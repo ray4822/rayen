@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Rayen</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset de base */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Conteneur principal (La carte) */
+        .profile-card {
+            background: white;
+            width: 100%;
+            max-width: 400px; /* Largeur max sur PC */
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        /* Image de profil */
+        .pp-container img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%; /* Cercle */
+            object-fit: cover;
+            border: 3px solid blueviolet;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: blueviolet;
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+        }
+
+        /* Sections Infos */
+        .info-box {
+            background: #f9f0ff;
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .info-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .info-box h2 {
+            font-size: 0.8rem;
+            color: #777;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .info-box h3 {
+            font-size: 1rem;
+            color: #333;
+            word-break: break-all; /* Pour que le mail ne dépasse pas sur mobile */
+        }
+
+        /* Lien cliquable pour le téléphone */
+        .info-box a {
+            text-decoration: none;
+            color: inherit;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="pp-container">
+            <img src="https://res.cloudinary.com/dn0k6htsv/image/upload/v1774041117/u5hlcfj1vgxbqjx1s7q6.png" alt="Rayen">
+        </div>
+
+        <h1>Pour plus d'informations</h1>
+
+        <div class="info-box">
+            <h2>Mail</h2>
+            <h3>med.rayen.dorai.1@gmail.com</h3>
+        </div>
+
+        <div class="info-box">
+            <h2>Téléphone</h2>
+            <h3><a href="tel:+21620907168">+216 20 907 168</a></h3>
+        </div>
+    </div>
+
+</body>
+</html>
